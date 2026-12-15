@@ -1,2 +1,2 @@
 # DBT_Source_Repo
-Sql Source files
+SQL source files for DBT.
